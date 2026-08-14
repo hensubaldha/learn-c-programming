@@ -1,0 +1,21 @@
+#include<stdio.h>
+int main()
+{
+	//declare variables 
+	float base, height, area;
+	
+	//read base and height
+	printf("enter base of triangle:");
+	scanf("%f", &base);
+	
+    printf("enter height of triangle:");
+    scanf("%f", &height);
+    
+    //calculate area
+    area = (base*height)/2;
+    
+    //display result
+    printf("area of triangle = %2.f", area);
+    
+    return 0;
+}
